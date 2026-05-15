@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Gêneros: posição 0 = prompt (não salvo) -->
+    <string-array name="generos">
+        <item>Selecione o Gênero</item>
+        <item>Romance</item>
+        <item>Fantasia</item>
+        <item>Terror</item>
+        <item>Ficção Científica</item>
+        <item>Biografia</item>
+        <item>Aventura</item>
+        <item>Policial</item>
+        <item>Drama</item>
+        <item>Autoajuda</item>
+    </string-array>
+
+    <!-- Status: posição 0 = prompt (não salvo) -->
+    <string-array name="status">
+        <item>Selecione o Status</item>
+        <item>Quero ler</item>
+        <item>Lendo</item>
+        <item>Concluído</item>
+    </string-array>
+
+    <!-- Filtro: posição 0 = Todos (sem filtro) -->
+    <string-array name="filtro">
+        <item>Todos</item>
+        <item>Romance</item>
+        <item>Fantasia</item>
+        <item>Terror</item>
+        <item>Ficção Científica</item>
+        <item>Biografia</item>
+        <item>Aventura</item>
+        <item>Policial</item>
+        <item>Drama</item>
+        <item>Autoajuda</item>
+    </string-array>
+
+</resources>

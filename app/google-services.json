@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322193804831",
+    "project_id": "ac2prova-ffcca",
+    "storage_bucket": "ac2prova-ffcca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322193804831:android:51392b86ea7e00b56acf2a",
+        "android_client_info": {
+          "package_name": "com.example.ac1_p"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBktGLqfE5yg_M6JUrCscm7OzxmD1RwL1s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
